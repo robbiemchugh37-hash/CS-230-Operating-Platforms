@@ -19,6 +19,7 @@ The purpose of Project 3 was to come up with the Final Design Document while des
 - Creating system designs and software
 - Making java application on Eclipse IDE virtual system
 - Evaluating system requirements and identifying constraints
+- Understanding design patterns such as the singleton and iterator patterns
 
 6. Professional Growth
 Overall, this course helped me improve on my understanding on how operating platforms work and their affects on software development, performance, and system functionality
